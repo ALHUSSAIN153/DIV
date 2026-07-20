@@ -1,0 +1,7 @@
+# --- Node / Frontend (React, Vite, TS) ---
+node_modules/
+dist/
+build/
+.eslintcache
+.env
+*.tsbuildinfo
